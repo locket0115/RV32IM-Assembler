@@ -42,6 +42,7 @@ CPUlator 공식 문서: https://cpulator.01xz.net/doc/
 - `tests/test_assembler.py`: 표준 라이브러리 기반 단위/오류 테스트
 - `tests/verify_llvm.py`: 독립 LLVM 인코더와 바이트 비교 (검증 전용)
 - `docs/design.md`: 설계와 과제 명세 적용 방식
+- `docs/process.md`: 개발 과정, 확인된 문제 및 대응, 오류 처리 검증
 - `docs/validation.md`: 실제 수행한 검증 및 남은 검증
 - `docs/prompts.md`: AI 사용 기록
 
@@ -54,3 +55,20 @@ python tests/verify_llvm.py ./assembler
 ```
 
 현재 검증 상태: 제공 예제 4개와 실제 명령어 56개를 LLVM 기계어와 비교하여 일치 확인. 실제 CPUlator의 장치 동작 및 제출 동영상은 사용자가 직접 확인하고 기록해야 한다.
+
+## 제출 자료 및 검증 상태
+
+- [설계 문서](docs/design.md)
+- [개발 과정 및 문제 해결](docs/process.md)
+- [검증 결과 및 실행 체크리스트](docs/validation.md)
+- [AI 사용 프롬프트](docs/prompts.md)
+- [단위 테스트 로그](docs/unit-test-log.txt) / [LLVM 비교 로그](docs/llvm-test-log.txt)
+
+자동화 검증은 2026-12-06 재실행에서도 단위 테스트 10개와 실제 명령어 56개 및 제공 예제 4개의 LLVM 비교를 모두 통과하였다. CPUlator에서의 실제 실행 확인 및 영상 제출은 아직 완료되지 않았다.
+
+### 동작 시연 영상
+
+- 예제 1: 스톱워치 — 촬영 및 링크 등록 예정
+- 예제 3: 공 튀기기 — 촬영 및 링크 등록 예정
+
+위 두 예제는 촬영 후보이며 실제 촬영 결과에 맞추어 예제명과 링크를 갱신한다.

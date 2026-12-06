@@ -1,0 +1,15 @@
+test_examples (__main__.Tests.test_examples) ... ok
+test_expr_and_csr (__main__.Tests.test_expr_and_csr) ... ok
+test_forward_and_back (__main__.Tests.test_forward_and_back) ... ok
+test_forward_li_constant_size (__main__.Tests.test_forward_li_constant_size) ... ok
+test_invalid (__main__.Tests.test_invalid) ... ok
+test_known_encodings (__main__.Tests.test_known_encodings) ... ok
+test_la (__main__.Tests.test_la) ... ok
+test_layout (__main__.Tests.test_layout) ... ok
+test_li (__main__.Tests.test_li) ... ok
+test_no_output_on_error (__main__.Tests.test_no_output_on_error) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.092s
+
+OK

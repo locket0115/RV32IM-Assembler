@@ -1,0 +1,10 @@
+/tmp/tmpr1t1f9wo/test.bin: 244 bytes, load/PC = 0x00010000
+/tmp/tmpr1t1f9wo/asm_example1.bin: 716 bytes, load/PC = 0x00010000
+/tmp/tmpr1t1f9wo/asm_example2.bin: 796 bytes, load/PC = 0x00010000
+/tmp/tmpr1t1f9wo/asm_example3.bin: 884 bytes, load/PC = 0x00010000
+/tmp/tmpr1t1f9wo/asm_example4.bin: 2380 bytes, load/PC = 0x00010000
+56 real instructions: exact match
+asm_example1.s: 716 bytes, exact match
+asm_example2.s: 796 bytes, exact match
+asm_example3.s: 884 bytes, exact match
+asm_example4.s: 2380 bytes, exact match
